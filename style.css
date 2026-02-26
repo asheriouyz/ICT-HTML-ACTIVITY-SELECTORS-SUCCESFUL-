@@ -1,0 +1,185 @@
+*
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    background:#f4f8ea;
+    color:#2f3e2f;
+}
+
+.header{
+    background:#9ccc8a;
+    padding:20px;
+    text-align:center;
+    border-bottom:4px solid #5f8f5f;
+}
+
+.header h1{
+    font-weight:600;
+    letter-spacing:1px;
+}
+.header {
+    background-color: #f0f8ff;
+    padding: 10px 20px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+
+.logo {
+    width: 50px; 
+    height: auto;
+}
+
+
+.tab-nav{
+    background:#7fbf7f;
+    padding:15px 10px 0;
+    text-align:center;
+    border-bottom:4px solid #5f8f5f;
+}
+
+.tab{
+    text-decoration:none;
+    background:#dff2c2;
+    color:#2f3e2f;
+    padding:12px 22px;
+    margin:0 6px;
+    display:inline-block;
+
+    border:3px solid #5f8f5f;
+    border-bottom:none;
+
+    border-radius:18px 18px 0 0;
+
+    font-weight:bold;
+
+    position:relative;
+    top:3px;
+
+    transition:0.25s;
+}
+
+.tab:hover{
+    background:#f3ffd9;
+    transform:translateY(-4px);
+}
+
+.tab.active{
+    background:#fffbea;
+    top:0;
+}
+
+.container{
+    width:85%;
+    margin:25px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    border:3px solid #8fbf7f;
+}
+
+h2{
+    margin-bottom:10px;
+    color:#4f7f4f;
+}
+
+h3{
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+.tagline{
+    text-align:center;
+    margin-top:15px;
+    font-style:italic;
+    font-size:18px;
+    color:#5f8f5f;
+}
+
+iframe{
+    display:block;
+    margin:15px auto;
+    border-radius:10px;
+}
+
+.lesson-card{
+    background:#f7fde8;
+    border:2px solid #9ccc8a;
+    border-radius:12px;
+    padding:15px;
+    margin:15px 0;
+    transition:0.3s;
+}
+
+.lesson-card:hover{
+    transform:scale(1.02);
+    background:#ecf7d3;
+}
+.example-box {
+    background: #f0fff0;      
+    border: 2px solid #9ccc8a;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin: 10px 0;
+    overflow-x: auto;          
+    font-family: "Courier New", monospace; 
+    font-size: 14px;
+    color: #2f3e2f;            
+}
+
+
+.about-img{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:15px auto;
+    border-radius:12px;
+}
+
+a{
+    color:#3c6f3c;
+}
+
+a:hover{
+    color:#1f4f1f;
+}
+
+form{
+    margin-top:15px;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    border:2px solid #9ccc8a;
+}
+
+button{
+    background:#9ccc8a;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#7fbf7f;
+}
+
+footer{
+    background:#9ccc8a;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+    border-top:4px solid #5f8f5f;
+}

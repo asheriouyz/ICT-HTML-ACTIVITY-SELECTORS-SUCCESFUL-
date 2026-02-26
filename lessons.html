@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lessons</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo-container">
+        <img src="https://i.pinimg.com/736x/ff/ea/1f/ffea1fe7b2357439f8be6bc169cb79f4.jpg" alt="The coding cats" class="logo">
+        <h1>ＴＨＥ Ｃ𑄝ＤＩＮＧ ＣＡＴＳ</h1>
+    </div>
+</header>
+<nav class="tab-nav">
+<a href="index.html" class="tab">Home</a>
+<a href="about.html" class="tab">About</a>
+<a href="lessons.html" class="tab active">Lessons</a>
+<a href="resources.html" class="tab">Resources</a>
+<a href="contact.html" class="tab">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="lesson-card">
+<h3>Hyperlinks</h3>
+<p>Hyperlinks connect web pages or resources. HTML uses the <code>&lt;a&gt;</code> tag. Common attributes:</p>
+<ul>
+  <li><strong>href</strong>: URL of the page/resource</li>
+  <li><strong>target</strong>: where to open the link (_blank, _self)</li>
+  <li><strong>download</strong>: prompts file download</li>
+  <li><strong>rel</strong>: relationship between current page and linked page (nofollow, noopener, etc.)</li>
+</ul>
+
+<p>Types of links:</p>
+<ul>
+  <li>Internal Link: points to another page in the same website.</li>
+  <li>External Link: points to a page on another website.</li>
+  <li>Anchor Link: points to a section within the same page.</li>
+  <li>Email Link: opens the default mail client.</li>
+  <li>Download Link: triggers file download.</li>
+</ul>
+
+<div class="example-box">
+<p><strong>Internal Link:</strong></p>
+<pre><code>&lt;a href="about.html"&gt;About Us&lt;/a&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>External Link:</strong></p>
+<pre><code>&lt;a href="https://www.wikipedia.org" target="_blank"&gt;Wikipedia&lt;/a&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Anchor Link:</strong></p>
+<pre><code>&lt;a href="#section1"&gt;Go to Section 1&lt;/a&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Email Link:</strong></p>
+<pre><code>&lt;a href="mailto:example@email.com"&gt;Send Email&lt;/a&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Download Link:</strong></p>
+<pre><code>&lt;a href="files/sample.pdf" download&gt;Download PDF&lt;/a&gt;</code></pre>
+</div>
+
+<p><em>Resources:</em> W3Schools, MDN Web Docs</p>
+</div>
+
+<div class="lesson-card">
+<h3>Frames (Iframes)</h3>
+<p>The <code>&lt;iframe&gt;</code> tag embeds an HTML page inside another. Attributes:</p>
+<ul>
+  <li><strong>src</strong>: URL of the embedded page</li>
+  <li><strong>width</strong> & <strong>height</strong>: dimensions</li>
+  <li><strong>scrolling</strong>: yes, no, auto</li>
+  <li><strong>frameborder</strong>: 0 or 1 (border visibility)</li>
+  <li><strong>allowfullscreen</strong>: allows full-screen content</li>
+</ul>
+
+<p>Types/Usage:</p>
+<ul>
+  <li>Inline Frame: standard embedded page.</li>
+  <li>Resizable/Scrollable Frame: users can scroll content.</li>
+  <li>Video Embeds: often used for YouTube or Vimeo.</li>
+</ul>
+
+<div class="example-box">
+<pre><code>&lt;iframe src="https://www.example.com" width="600" height="400" scrolling="yes" frameborder="0"&gt;&lt;/iframe&gt;</code></pre>
+</div>
+
+<p><em>Resources:</em> W3Schools, MDN Web Docs</p>
+</div>
+
+<div class="lesson-card">
+<h3>Web Forms</h3>
+<p>Forms collect user data. The main tag is <code>&lt;form&gt;</code>:</p>
+<ul>
+  <li><strong>action</strong>: URL to send data</li>
+  <li><strong>method</strong>: get/post</li>
+  <li><strong>enctype</strong>: encoding type for file uploads</li>
+</ul>
+
+<p>Input types with description:</p>
+<ul>
+  <li>Text - single line input</li>
+  <li>Password - hides text</li>
+  <li>Radio - select one option</li>
+  <li>Checkbox - select multiple options</li>
+  <li>Email - validates email format</li>
+  <li>Number - numeric input</li>
+  <li>Date - selects date</li>
+  <li>Textarea - multi-line input</li>
+  <li>Submit - sends data</li>
+  <li>Button - triggers action</li>
+  <li>File - uploads a file</li>
+</ul>
+
+<div class="example-box">
+<p><strong>Text Field:</strong></p>
+<pre><code>&lt;input type="text" name="username" placeholder="Enter your name"&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Password Field:</strong></p>
+<pre><code>&lt;input type="password" name="password" placeholder="Enter your password"&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Radio Button:</strong></p>
+<pre><code>&lt;input type="radio" name="gender" value="male"&gt; Male
+&lt;input type="radio" name="gender" value="female"&gt; Female</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Checkbox:</strong></p>
+<pre><code>&lt;input type="checkbox" name="subscribe" value="newsletter"&gt; Subscribe</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Email Field:</strong></p>
+<pre><code>&lt;input type="email" name="email" placeholder="Enter your email"&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Number Field:</strong></p>
+<pre><code>&lt;input type="number" name="age" min="1" max="100"&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Date Field:</strong></p>
+<pre><code>&lt;input type="date" name="birthday"&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Textarea:</strong></p>
+<pre><code>&lt;textarea name="message" rows="4" cols="50" placeholder="Write your message here"&gt;&lt;/textarea&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Submit Button:</strong></p>
+<pre><code>&lt;input type="submit" value="Send"&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>Regular Button:</strong></p>
+<pre><code>&lt;button type="button" onclick="alert('Clicked!')"&gt;Click Me&lt;/button&gt;</code></pre>
+</div>
+
+<div class="example-box">
+<p><strong>File Upload:</strong></p>
+<pre><code>&lt;input type="file" name="resume"&gt;</code></pre>
+</div>
+
+<p><em>Resources:</em> W3Schools, MDN Web Docs</p>
+</div>
+
+<div class="lesson-card">
+<h3>Introduction to CSS</h3>
+<p>CSS styles HTML elements. Three ways to apply CSS:</p>
+<ul>
+  <li>Inline: style attribute in element</li>
+  <li>Internal: inside <code>&lt;style&gt;</code> tags</li>
+  <li>External: <code>&lt;link rel="stylesheet" href="style.css"&gt;</code></li>
+</ul>
+
+<div class="example-box">
+<pre><code>p {
+  color: blue;
+  font-size: 16px;
+}</code></pre>
+</div>
+
+<p><em>Resources:</em> W3Schools, MDN Web Docs</p>
+</div>
+
+<div class="lesson-card">
+<h3>CSS Selectors, Div, Span, Class & ID</h3>
+<p>Selectors target elements for styling. Examples:</p>
+<ul>
+  <li>Class: <code>class="classname"</code></li>
+  <li>ID: <code>id="uniqueid"</code></li>
+  <li>Div: block-level container</li>
+  <li>Span: inline container</li>
+</ul>
+
+<div class="example-box">
+<pre><code>&lt;div class="container" id="main"&gt;
+  &lt;p&gt;This is a &lt;span class="highlight"&gt;highlighted&lt;/span&gt; text.&lt;/p&gt;
+&lt;/div&gt;
+
+#main { background-color: lightgray; }
+.highlight { color: red; }
+a:hover { color: green; }</code></pre>
+</div>
+
+<p><em>Resources:</em> W3Schools, MDN Web Docs</p>
+</div>
+
+<div class="lesson-card">
+<h3>Formatting Text with CSS</h3>
+<p>Common properties:</p>
+<ul>
+  <li>color, font-family, font-size</li>
+  <li>text-align, text-decoration, font-weight</li>
+</ul>
+
+<div class="example-box">
+<pre><code>h1 {
+  color: navy;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  text-decoration: underline;
+  font-weight: bold;
+}</code></pre>
+</div>
+
+<p><em>Resources:</em> W3Schools, MDN Web Docs</p>
+</div>
+
+<div class="lesson-card">
+<h3>Formatting Layout with CSS</h3>
+<p>Layouts organize content. Key techniques:</p>
+<ul>
+  <li>Box Model: margin, border, padding, content</li>
+  <li>Flexbox: align elements in row/column</li>
+  <li>Grid: rows and columns</li>
+  <li>Positioning: static, relative, absolute, fixed</li>
+</ul>
+
+<div class="example-box">
+<pre><code>.container {
+  display: flex;
+  justify-content: space-around;
+}</code></pre>
+</div>
+
+<p><em>Resources:</em> W3Schools, MDN Web Docs</p>
+</div>
+
+</div>
+
+<footer>
+    <i>janaangelap@gmail.com 9 - ASSERTIVENESS</i><br>
+    © 2026 THE C𑄝DING CATS
+</footer>
+
+</body>
+</html>
